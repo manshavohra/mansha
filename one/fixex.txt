@@ -1,0 +1,11 @@
+<<<<<<< HEAD
+this file is used to fix the bug 
+
+=======
+this file is used to fix the bug 
+>>>>>>> bug-fix
+
+new bug is ready
+third bug 
+fourth bug fixed
+fifth bug 
