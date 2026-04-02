@@ -18,3 +18,5 @@ this file is used to fix the bug
 mansha vohra is here 
 >>>>>>> bug-fix
  fixes for pink mode
+
+ another fix for purple 
